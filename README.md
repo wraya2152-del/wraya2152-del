@@ -43,6 +43,14 @@ The code for most of these stays private while I tidy it up. Full write-ups, liv
 
 **On the office side:** records management · data entry · correspondence · inventory control · customer service
 
+## Contribution activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wraya2152-del/wraya2152-del/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wraya2152-del/wraya2152-del/output/snake-light.svg">
+  <img alt="A snake eating my contribution graph" src="https://raw.githubusercontent.com/wraya2152-del/wraya2152-del/output/snake-dark.svg" width="100%">
+</picture>
+
 ## Learning right now
 
 - BSc Information Technology, University of the Commonwealth Caribbean
