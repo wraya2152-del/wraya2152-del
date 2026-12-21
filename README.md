@@ -46,9 +46,9 @@ The code for most of these stays private while I tidy it up. Full write-ups, liv
 ## Contribution activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wraya2152-del/wraya2152-del/output/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wraya2152-del/wraya2152-del/output/snake-light.svg">
-  <img alt="A snake eating my contribution graph" src="https://raw.githubusercontent.com/wraya2152-del/wraya2152-del/output/snake-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="dist/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="dist/snake-light.svg">
+  <img alt="A snake eating my contribution graph" src="dist/snake-dark.svg" width="100%">
 </picture>
 
 ## Learning right now
