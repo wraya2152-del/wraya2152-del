@@ -24,8 +24,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake-dark.svg?palette=github-dark&color_snake=#5fe3c0&color_dots=#161b22,#0b3a33,#0f6e5a,#2fbf9b,#5fe3c0
-            dist/snake-light.svg?color_snake=#0f8f72&color_dots=#ebedf0,#b8f0e0,#6fd9bd,#25b592,#0f8f72
+            dist/snake-dark.svg?palette=github-dark&color_snake=#e3a64e&color_dots=#161b22,#3b2a14,#7a5320,#b7791f,#e3a64e
+            dist/snake-light.svg?color_snake=#b7791f&color_dots=#ebedf0,#f6dfb5,#e8b96a,#cf9440,#b7791f
 
       - name: Save the snake in this repo so the README loads it directly
         run: |
