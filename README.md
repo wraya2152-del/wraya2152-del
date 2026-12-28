@@ -1,4 +1,4 @@
-<a href="https://dimariowray.com"><img src="banner.png" alt="Dimario Wray: Administrative Assistance · Software Engineering" width="100%"></a>
+<a href="https://dimariowray.com"><img src="banner.png" alt="Dimario Wray: Business Administration · Software. Finding and fixing friction in school and office admin." width="100%"></a>
 
 <p align="center">
   <a href="https://dimariowray.com"><img src="https://img.shields.io/badge/Portfolio-dimariowray.com-b7791f?style=flat-square&labelColor=0d1117&logo=googlechrome&logoColor=e3a64e" alt="Portfolio: dimariowray.com"></a>
@@ -9,11 +9,13 @@
 
 ## Hi, I'm Dimario
 
-I spent a year on a Business Administration traineeship with HEART/NSTA Trust at a Jamaican high school: front desk, records, vouchers, inventory and official letters. That year showed me how much of an office's day goes into redoing the same paperwork, so I started building tools to take it off people's plates.
+I'm still early on this road, and I'm learning as I go.
 
-I'm now studying for a **BSc in Information Technology** at the University of the Commonwealth Caribbean, and I document every build, from the first idea to how it's secured, at **[dimariowray.com](https://dimariowray.com)**.
+I did a Business Administration traineeship with HEART/NSTA Trust in a school office: front desk, vouchers and receipts, inventory, filing and records. A lot of that work took longer than it needed to, so I started trying to build small tools to help. Some of them work well. Some are still rough around the edges.
 
-## What I'm building
+Right now I'm studying for a **BSc in Information Technology** at the University of the Commonwealth Caribbean, and I keep track of every project, the wins and the stuff I'm still figuring out, at **[dimariowray.com](https://dimariowray.com)**.
+
+## Things I've built so far
 
 | | Project | What it does | Status |
 |:-:|---|---|---|
@@ -21,9 +23,9 @@ I'm now studying for a **BSc in Information Technology** at the University of th
 | 02 | **Inventoria** | Inventory management for admin offices: one master list, with numbering that looks after itself. | Deployed |
 | 03 | **Setwork** | Exam and test paper formatting for teachers: type the questions in, get a properly laid-out paper out. | V1 built · paused |
 | 04 | **LetterForge** | Upload a Word letter once, mark what changes, then fill it and export it with the formatting untouched. | In progress |
-| 05 | **[dimariowray.com](https://dimariowray.com)** | My portfolio and build journal, hand-written from scratch and locked down tight. [Source →](https://github.com/wraya2152-del/Dimario-Wray-Portfolio-Website-) | Live |
+| 05 | **[dimariowray.com](https://dimariowray.com)** | My portfolio and build journal: a pen writes the name and the ink follows you down the page. Hand-written from scratch. [Source →](https://github.com/wraya2152-del/Dimario-Wray-Portfolio-Website-) | Live |
 
-The code for most of these stays private while I tidy it up. Full write-ups, live demos and security notes for each one are on the [portfolio](https://dimariowray.com/#projects).
+The code for most of these stays private while I tidy it up. Full write-ups, live demos and security notes for each one are on the [portfolio](https://dimariowray.com/#work).
 
 ## Toolkit
 
@@ -56,4 +58,4 @@ The code for most of these stays private while I tidy it up. Full write-ups, liv
 - BSc Information Technology, University of the Commonwealth Caribbean
 - Python Essentials 1, Cisco Networking Academy (completed)
 
-<p align="center"><sub>Building in public, one project at a time.</sub></p>
+<p align="center"><sub>Still learning, one project at a time.</sub></p>
