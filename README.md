@@ -1,10 +1,10 @@
 <a href="https://dimariowray.com"><img src="banner.png" alt="Dimario Wray: Administrative Assistance · Software Engineering" width="100%"></a>
 
 <p align="center">
-  <a href="https://dimariowray.com"><img src="https://img.shields.io/badge/Portfolio-dimariowray.com-1f6feb?style=flat-square&labelColor=0d1117&logo=googlechrome&logoColor=7cc4ff" alt="Portfolio: dimariowray.com"></a>
-  <a href="https://www.linkedin.com/in/dimariowray/"><img src="https://img.shields.io/badge/LinkedIn-dimariowray-1f6feb?style=flat-square&labelColor=0d1117&logo=linkedin&logoColor=7cc4ff" alt="LinkedIn"></a>
-  <a href="https://transcriptaforschools.com"><img src="https://img.shields.io/badge/Transcripta-live-1f6feb?style=flat-square&labelColor=0d1117&logo=googleclassroom&logoColor=7cc4ff" alt="Transcripta"></a>
-  <img src="https://img.shields.io/badge/Based_in-St._Ann,_Jamaica-1f6feb?style=flat-square&labelColor=0d1117&logo=googlemaps&logoColor=7cc4ff" alt="Based in St. Ann, Jamaica">
+  <a href="https://dimariowray.com"><img src="https://img.shields.io/badge/Portfolio-dimariowray.com-0f8f72?style=flat-square&labelColor=0d1117&logo=googlechrome&logoColor=5fe3c0" alt="Portfolio: dimariowray.com"></a>
+  <a href="https://www.linkedin.com/in/dimariowray/"><img src="https://img.shields.io/badge/LinkedIn-dimariowray-0f8f72?style=flat-square&labelColor=0d1117&logo=linkedin&logoColor=5fe3c0" alt="LinkedIn"></a>
+  <a href="https://transcriptaforschools.com"><img src="https://img.shields.io/badge/Transcripta-live-0f8f72?style=flat-square&labelColor=0d1117&logo=googleclassroom&logoColor=5fe3c0" alt="Transcripta"></a>
+  <img src="https://img.shields.io/badge/Based_in-St._Ann,_Jamaica-0f8f72?style=flat-square&labelColor=0d1117&logo=googlemaps&logoColor=5fe3c0" alt="Based in St. Ann, Jamaica">
 </p>
 
 ## Hi, I'm Dimario
@@ -28,17 +28,17 @@ The code for most of these stays private while I tidy it up. Full write-ups, liv
 ## Toolkit
 
 <p>
-  <img src="https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=7cc4ff" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=7cc4ff" alt="Python">
-  <img src="https://img.shields.io/badge/HTML5-0d1117?style=flat-square&logo=html5&logoColor=7cc4ff" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-0d1117?style=flat-square&logo=css&logoColor=7cc4ff" alt="CSS3">
-  <img src="https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=7cc4ff" alt="React">
-  <img src="https://img.shields.io/badge/Vite-0d1117?style=flat-square&logo=vite&logoColor=7cc4ff" alt="Vite">
-  <img src="https://img.shields.io/badge/Tailwind_CSS-0d1117?style=flat-square&logo=tailwindcss&logoColor=7cc4ff" alt="Tailwind CSS">
-  <img src="https://img.shields.io/badge/Supabase-0d1117?style=flat-square&logo=supabase&logoColor=7cc4ff" alt="Supabase">
-  <img src="https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&logo=postgresql&logoColor=7cc4ff" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/Vercel-0d1117?style=flat-square&logo=vercel&logoColor=7cc4ff" alt="Vercel">
-  <img src="https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=7cc4ff" alt="Git">
+  <img src="https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=5fe3c0" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=5fe3c0" alt="Python">
+  <img src="https://img.shields.io/badge/HTML5-0d1117?style=flat-square&logo=html5&logoColor=5fe3c0" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-0d1117?style=flat-square&logo=css&logoColor=5fe3c0" alt="CSS3">
+  <img src="https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=5fe3c0" alt="React">
+  <img src="https://img.shields.io/badge/Vite-0d1117?style=flat-square&logo=vite&logoColor=5fe3c0" alt="Vite">
+  <img src="https://img.shields.io/badge/Tailwind_CSS-0d1117?style=flat-square&logo=tailwindcss&logoColor=5fe3c0" alt="Tailwind CSS">
+  <img src="https://img.shields.io/badge/Supabase-0d1117?style=flat-square&logo=supabase&logoColor=5fe3c0" alt="Supabase">
+  <img src="https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&logo=postgresql&logoColor=5fe3c0" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Vercel-0d1117?style=flat-square&logo=vercel&logoColor=5fe3c0" alt="Vercel">
+  <img src="https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=5fe3c0" alt="Git">
 </p>
 
 **On the office side:** records management · data entry · correspondence · inventory control · customer service
