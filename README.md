@@ -24,7 +24,6 @@ Today I'm the founder of **[Transcripta](https://transcriptaforschools.com)**, l
 | 02 | **Inventoria** | Replaces spreadsheet inventory tracking for admin offices: one master list, a filtered view per office, and line numbers that update themselves. | Deployed |
 | 03 | **Setwork** | Exam and test paper formatting for teachers: type the questions in, get a properly laid-out paper out. | V1 built · paused |
 | 04 | **LetterForge** | Reusable official letters: upload a Word letter once, tag what changes, fill in new details and export with the formatting untouched. | In progress |
-| 05 | **[dimariowray.com](https://dimariowray.com)** | My portfolio and build journal, styled like an old terminal, with a link page at [/links](https://dimariowray.com/links). Hand-written from scratch. [Source →](https://github.com/wraya2152-del/Dimario-Wray-Portfolio-Website-) | Live |
 
 The code for most of these is private. Full write-ups, live demos and security notes for each one are on the [portfolio](https://dimariowray.com/#work).
 
