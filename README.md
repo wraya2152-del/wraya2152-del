@@ -1,4 +1,4 @@
-<a href="https://dimariowray.com"><img src="banner.png" alt="A terminal window running fixFriction on transcripts: status done, saved. dimariowray.com" width="100%"></a>
+<a href="https://dimariowray.com"><img src="banner.png" alt="Finding and fixing friction in school and office admin." width="100%"></a>
 
 <p align="center">
   <a href="https://dimariowray.com"><img src="https://img.shields.io/badge/Portfolio-dimariowray.com-b37a00?style=flat-square&labelColor=0d1117&logo=googlechrome&logoColor=ffb000" alt="Portfolio: dimariowray.com"></a>
